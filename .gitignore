@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Build & Packaging Artifacts (upload .exe to GitHub Releases instead)
+build/
+dist/
+_build_onefile/
+_internal/
+release/
+vendor_runtime/
+*.exe
+
+# Local Runtime / Sensitive Data
+output/
+*.key
+private_key.json
+issued_keys.json
+settings.json
+custom_rules.txt
+.instance.lock
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

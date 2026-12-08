@@ -1,0 +1,33 @@
+﻿# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(4, 0, 0, 0),
+    prodvers=(4, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'080404B0',
+          [
+            StringStruct(u'CompanyName', u'Monster.睿'),
+            StringStruct(u'FileDescription', u'净痕 Studio (PureTrace) - 本地多模态痕迹净化工作站'),
+            StringStruct(u'FileVersion', u'4.0.0.0'),
+            StringStruct(u'InternalName', u'PureTrace'),
+            StringStruct(u'LegalCopyright', u'Copyright (C) 2026 Monster.睿. All rights reserved.'),
+            StringStruct(u'OriginalFilename', u'PureTrace.exe'),
+            StringStruct(u'ProductName', u'净痕 Studio · PureTrace'),
+            StringStruct(u'ProductVersion', u'4.0.0'),
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
+  ]
+)
